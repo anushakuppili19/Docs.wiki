@@ -41,3 +41,46 @@ Create a single-line pipe to cat the file, cut out the relevant field and aggreg
 
 ***
 
+<img width="570" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/381c73ae-9107-42db-bec8-4162934c924d">
+
+***
+<img width="260" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/23305e92-e76e-47fc-8316-91167008cc90">
+
+<img width="371" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/47feed3e-4700-4276-be75-b493796d1a62">
+
+***
+
+<img width="565" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/85cd495c-e380-4a90-b4ff-e945218b08bf">
+
+***
+<img width="413" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/cfe161bb-b4d6-43e8-aeb0-7469d0c35620">
+
+***
+<img width="566" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/f38c1c49-f25f-4291-901b-30917e9be373">
+
+***
+<img width="560" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/349cfd3e-109e-4566-a0dd-5b7b83595967">
+
+***
+<img width="419" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/161ca371-25ae-42eb-8bc0-cc0a812372fb">
+
+***
+<img width="309" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/727eaac2-46e1-4cad-beaa-74a81fd3e60a">
+
+***
+<img width="478" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/2410813f-2015-4076-8740-425796b7e4ce">
+
+***
+<img width="346" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/4dc61ddd-426b-4a07-8e9b-10851725891c">
+
+`# Create empty associative array
+declare -a "model_metrics"
+
+# Add the key-value pairs
+model_metrics[0]=(model_accuracy,98)
+model_metrics[1]=(model_name,"knn")
+model_metrics[1]+=(model_f1,0.82)`
+
+<img width="538" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/69f630e9-010b-4f4c-b7c0-77f81eb3602e">
+
+***
