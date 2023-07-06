@@ -33,3 +33,11 @@ Create a single-line pipe to cat the file, cut out the relevant field and aggreg
 
 ***
 <img width="515" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/e2331c2f-f6ba-4430-8766-31a0ef436acc">
+
+
+***
+
+<img width="563" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/2d026c6d-62d2-4fb2-b9fa-b9a7dad0aeff">
+
+***
+
