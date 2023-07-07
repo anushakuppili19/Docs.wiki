@@ -92,3 +92,84 @@ model_metrics[1]+=(model_f1,0.82)`
 <img width="414" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/6e9f8c79-f47c-42e7-9109-991d3f4f31f8">
 
 <img width="548" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/f4026682-f73d-46db-91fc-1e9b96a2df4e">
+
+<img width="540" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/41caf6ef-a5dc-4fe7-9da4-3e155ad639f6">
+
+***
+
+<img width="278" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/3d62aa69-0e67-4132-8002-985396999f69">
+
+
+<img width="442" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/4a48687d-68fc-4033-a25b-eca196fe47cd">
+
+<img width="550" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/0629d640-7cd9-41a6-ad64-cf75637c1fd7">
+
+
+<img width="532" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/9bfd6689-794e-4520-b158-74032a211aed">
+
+<img width="379" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/07477c3f-3c69-41a2-a857-fe74c1cdc522">
+
+***
+<img width="374" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/5696da7c-603e-4bfb-ba64-1367252d35fc">
+
+<img width="400" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/99c1addb-7bc9-4d9e-891c-b37508cda4ca">
+
+***
+
+<img width="323" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/145e5f93-da38-4058-8abf-1484de742be8">
+
+
+***
+
+<img width="361" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/76df0ab2-e908-45f3-b186-f9a34e0b8047">
+
+
+***
+<img width="547" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/8a8180b0-927d-4d2c-8235-1c21a22768e9">
+
+***
+
+<img width="375" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/bdbffa18-46f0-4763-a620-138499d70d8d">
+
+***
+<img width="370" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/53e3cd15-b11f-4242-96d2-580d8622603c">
+
+***
+<img width="560" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/3c39bc5b-d27d-4451-a12e-4b3887a1916a">
+
+***
+<img width="501" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/3ad3f866-33e9-47ef-b063-239fc9829e33">
+
+***
+
+<img width="299" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/94d9a15f-2e24-4abd-bd37-c76a75c4826f">
+
+***
+<img width="569" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/ba0ec679-eda3-40d9-bbaa-efe8bbcd8582">
+
+***
+<img width="379" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/0e34406c-1ab9-45b0-9c78-21a522c845f6">
+
+***
+`# Create a function
+function get_number_wins () {
+
+  # Filter aggregate results by argument
+  win_stats=$(cat soccer_scores.csv | cut -d "," -f2 | egrep -v 'Winner'| sort | uniq -c | egrep "$1")
+
+}
+
+# Call the function with specified argument
+get_number_wins "Etar"
+
+# Print out the global variable
+echo "The aggregated stats are: $win_stats"`
+<img width="248" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/a85a77de-ca47-44ab-972e-68f077e0a167">
+
+***
+
+<img width="320" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/11ef2191-cd53-49c6-85ee-354ecef75d5b">
+
+
+***
+<img width="557" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/92202a7d-e571-4349-98e8-a99fefa772c8">
