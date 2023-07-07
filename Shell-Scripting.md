@@ -84,3 +84,11 @@ model_metrics[1]+=(model_f1,0.82)`
 <img width="538" alt="image" src="https://github.com/anushakuppili19/Shell-Scripting/assets/137825653/69f630e9-010b-4f4c-b7c0-77f81eb3602e">
 
 ***
+<img width="527" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/440d1460-a140-44be-91f6-ef118300ff3b">
+
+
+<img width="339" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/04ec629e-485d-4128-94b6-a144db5c1eb2">
+
+<img width="414" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/6e9f8c79-f47c-42e7-9109-991d3f4f31f8">
+
+<img width="548" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/f4026682-f73d-46db-91fc-1e9b96a2df4e">
