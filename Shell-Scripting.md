@@ -173,3 +173,14 @@ echo "The aggregated stats are: $win_stats"`
 
 ***
 <img width="557" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/92202a7d-e571-4349-98e8-a99fefa772c8">
+
+***
+<img width="554" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/befecc0d-c339-4af0-9d16-8e4caaaffb12">
+
+***
+<img width="565" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/d8c08075-6fce-40f9-8014-d254b41b3059">
+
+***
+<img width="575" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/29e7fea6-6239-4478-9a7c-79cafdbc3cfa">
+
+***
