@@ -101,4 +101,4 @@
 
 ***
 
-https://images.datacamp.com/image/upload/v1656573882/Marketing/Blog/git_cheat_sheet.pdf
+https://www.datacamp.com/cheat-sheet/git-cheat-sheet
