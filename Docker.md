@@ -1,0 +1,26 @@
+
+<img width="473" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/f457047b-ad99-43a6-8d4f-6a5cc27f6632">
+<img width="572" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/abea91f5-fd8b-4661-b077-f50fd0f39cbd">
+<img width="452" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/7c2c652c-8f66-4df5-a7ee-5faf8127b287">
+<img width="481" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/fd422221-9b64-46a3-aebf-b0c51ce72c25">
+<img width="538" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/9d9bb2bf-47fe-4038-b6be-52a236cbeb90">
+<img width="533" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/a99df4b6-8e61-4c11-884a-9ce949fab88a">
+<img width="290" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/e13577bc-08ef-4f74-bd8d-a239e4740d56">
+
+<img width="644" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/70ec8bf4-0408-472a-b63c-878a76b782bb">
+
+***
+<img width="516" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/845c52fc-b2b9-4ae6-bb08-5da3b93f08d1">
+<img width="555" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/4046774d-5c31-4394-a5ed-f1545cde8b6f">
+
+# ** Images and Containers**
+
+The daemon manages both images and containers, but there is a difference between them. While an image is a blueprint or recipe, like an idle copy of a hard drive with all the software we want to run, a container is a running image, like a copy of that same hard drive plugged into a running computer. We could create an image with Ubuntu and python3 point 9 installed. Once we start this image, we'll have a running container with Ubuntu and python3 point 9 where we can execute our code.
+
+1 https://docs.docker.com/engine/
+2 https://docs.docker.com/get-started/overview/#docker-architecture
+
+***
+<img width="506" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/3ab0e29a-aa30-4a0e-9968-43e241a3f82b">
+<img width="512" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/4f0e1770-c04c-4399-ae2f-1ad809ee783b">
+<img width="453" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/cbcf80c8-9075-4659-8696-78a253025c67">
