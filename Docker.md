@@ -27,3 +27,8 @@ The daemon manages both images and containers, but there is a difference between
 
 ***
 <img width="552" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/a200e55d-6f19-458a-9011-e85212d39fbe">
+
+***
+<img width="512" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/4b79b1ff-bcdd-4ccf-a75f-30265fda0c3d">
+<img width="479" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/836e2a1a-a2cc-47b8-98cb-a576e12bd5ea">
+<img width="563" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/a211fbce-73ee-4d51-9c4c-c97d49ddb7e2">
