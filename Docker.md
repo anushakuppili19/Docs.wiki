@@ -32,3 +32,11 @@ The daemon manages both images and containers, but there is a difference between
 <img width="512" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/4b79b1ff-bcdd-4ccf-a75f-30265fda0c3d">
 <img width="479" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/836e2a1a-a2cc-47b8-98cb-a576e12bd5ea">
 <img width="563" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/a211fbce-73ee-4d51-9c4c-c97d49ddb7e2">
+<img width="371" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/f76a1076-7295-4469-a7e8-ce5f210334aa">
+<img width="497" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/59c2f7e1-aed4-4ec2-9699-f7d2ad1ac29c">
+<img width="551" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/984533d4-9895-476f-bc97-39bb5268e039">
+<img width="499" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/ef3929d2-37e4-4913-8fb2-b87ae5d6391e">
+<img width="488" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/cab7b71e-edb9-473f-a5d3-04a0e8994bdd">
+<img width="371" alt="image" src="https://github.com/anushakuppili19/Docs/assets/137825653/4d2ce621-98fd-4c5a-8a7b-1402db3435ad">
+
+***
